@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="844" viewBox="0 0 390 844">
+<rect width="390" height="844" fill="#ffffff"/>
+<rect x="12" y="12" width="366" height="820" rx="28" fill="none" stroke="#222" stroke-width="2"/>
+<text x="30" y="48" font-family="Arial" font-size="12" fill="#333">9:41</text>
+<text x="350" y="48" font-family="Arial" font-size="12" fill="#333">● ● ▰</text>
+<text x="28" y="95" font-family="Arial" font-size="24" font-weight="bold" text-anchor="start" fill="#222">Add a new task</text>
+<text x="28" y="130" font-family="Arial" font-size="12" font-weight="normal" text-anchor="start" fill="#222">Enter the details below</text>
+<text x="28" y="195" font-family="Arial" font-size="13" font-weight="bold" text-anchor="start" fill="#222">Task title</text>
+<rect x="25" y="210" width="340" height="52" rx="8" fill="white" stroke="#555" stroke-width="1.5"/>
+<text x="43" y="242" font-family="Arial" font-size="12" font-weight="normal" text-anchor="start" fill="#222">e.g. Complete DSA assignment</text>
+<text x="28" y="300" font-family="Arial" font-size="13" font-weight="bold" text-anchor="start" fill="#222">Subject</text>
+<rect x="25" y="315" width="340" height="52" rx="8" fill="white" stroke="#555" stroke-width="1.5"/>
+<text x="43" y="347" font-family="Arial" font-size="12" font-weight="normal" text-anchor="start" fill="#222">Select subject  ▾</text>
+<text x="28" y="400" font-family="Arial" font-size="13" font-weight="bold" text-anchor="start" fill="#222">Due date</text>
+<rect x="25" y="415" width="340" height="52" rx="8" fill="white" stroke="#555" stroke-width="1.5"/>
+<text x="43" y="447" font-family="Arial" font-size="12" font-weight="normal" text-anchor="start" fill="#222">DD / MM / YYYY</text>
+<text x="28" y="500" font-family="Arial" font-size="13" font-weight="bold" text-anchor="start" fill="#222">Priority</text>
+<rect x="25" y="515" width="340" height="52" rx="8" fill="white" stroke="#555" stroke-width="1.5"/>
+<text x="43" y="547" font-family="Arial" font-size="12" font-weight="normal" text-anchor="start" fill="#222">Low      Medium      High</text>
+<rect x="25" y="625" width="340" height="54" rx="8" fill="white" stroke="#555" stroke-width="1.5"/>
+<text x="195" y="659" font-family="Arial" font-size="15" font-weight="bold" text-anchor="middle" fill="#222">Save task</text>
+<text x="195" y="720" font-family="Arial" font-size="13" font-weight="normal" text-anchor="middle" fill="#222">Cancel</text>
+<text x="195" y="810" text-anchor="middle" font-family="Arial" font-size="10" fill="#777">LOW-FIDELITY WIREFRAME</text>
+</svg>

@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Study Planner — Low Fidelity Prototype</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#eee;font:15px Arial,sans-serif;color:#222}
+.phone{width:min(390px,100%);min-height:820px;margin:20px auto;background:#fff;border:2px solid #222;border-radius:28px;padding:24px 20px 85px;position:relative}
+h1{font-size:23px;margin:24px 0 8px}p{color:#555;font-size:13px}
+.card,.field,button{border:1.5px solid #666;border-radius:8px;background:white;padding:15px;margin:12px 0;width:100%;text-align:left}
+button{cursor:pointer;font-weight:bold;text-align:center}.nav{position:absolute;bottom:15px;left:15px;right:15px;display:flex;gap:5px}
+.nav button{font-size:11px;padding:12px 3px}.screen{display:none}.screen.active{display:block}.muted{color:#777;font-size:11px}
+label{display:block;font-weight:bold;margin-top:20px}input,select{width:100%;padding:14px;border:1px solid #777;border-radius:7px;margin-top:7px}
+</style></head><body><main class="phone">
+<section id="home" class="screen active"><p>9:41</p><h1>Good morning, Ananya!</h1><p>Here's your study plan for today.</p>
+<div class="card"><b>TODAY'S PROGRESS</b><h2>2 of 5 tasks completed</h2></div>
+<div class="card"><b>NEXT UP</b><p>DBMS revision · 4:00 PM</p></div><h3>Today's tasks</h3>
+<div class="card">□ Complete DSA assignment</div><div class="card">□ Review Java notes</div><div class="card">✓ Submit lab record</div>
+<button onclick="show('add')">+ Add task</button></section>
+<section id="tasks" class="screen"><p>9:41</p><h1>My Tasks</h1><p>Keep your deadlines under control.</p><div class="field">Search tasks...</div><h3>Upcoming</h3><div class="card">□ DSA assignment<br><small>Due tomorrow · High priority</small></div><div class="card">□ DBMS unit revision<br><small>Due Friday · Medium priority</small></div><h3>Completed</h3><div class="card">✓ Python practice</div></section>
+<section id="add" class="screen"><p>9:41</p><h1>Add a new task</h1><p>Enter the details below.</p><label>Task title</label><input id="taskTitle" placeholder="e.g. Complete DSA assignment"><label>Subject</label><select><option>Select subject</option><option>DSA</option><option>DBMS</option><option>Java</option></select><label>Due date</label><input type="date"><label>Priority</label><select><option>Medium</option><option>Low</option><option>High</option></select><button onclick="saveTask()">Save task</button><p id="saved" class="muted"></p></section>
+<section id="schedule" class="screen"><p>9:41</p><h1>Weekly schedule</h1><p>Plan focused study sessions.</p><div class="card">MONDAY<br>4:00 PM · Data Structures</div><div class="card">TUESDAY<br>5:00 PM · Mathematics</div><div class="card">WEDNESDAY<br>3:30 PM · DBMS revision</div><div class="card">THURSDAY<br>4:30 PM · Java practice</div><div class="card">FRIDAY<br>5:00 PM · Weekly review</div></section>
+<section id="progress" class="screen"><p>9:41</p><h1>Your progress</h1><p>A quick look at your study habits.</p><div class="card"><h2>18</h2>Tasks done</div><div class="card"><h2>6</h2>Study sessions</div><h3>Recent achievements</h3><div class="card">✓ Completed 5 tasks this week<br><small>Keep up the good work!</small></div></section>
+<nav class="nav"><button onclick="show('home')">Home</button><button onclick="show('tasks')">Tasks</button><button onclick="show('add')">+ Add</button><button onclick="show('schedule')">Schedule</button><button onclick="show('progress')">Progress</button></nav>
+</main><script>
+function show(id){document.querySelectorAll('.screen').forEach(s=>s.classList.remove('active'));document.getElementById(id).classList.add('active')}
+function saveTask(){let t=document.getElementById('taskTitle').value.trim();document.getElementById('saved').textContent=t?'Task “'+t+'” saved in this demo.':'Please enter a task title.'}
+</script></body></html>
